@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+.env*
+*.pem
+*.key
+.DS_Store
+/cong-cu/tao-phieu/n/
+/cong-cu/tao-phieu/opts.json
+/cong-cu/tao-phieu/*.html
+/cong-cu/tao-phieu/*.pdf
+/cong-cu/tao-phieu/*.json
+!/cong-cu/tao-phieu/package.json
+!/cong-cu/tao-phieu/package-lock.json
